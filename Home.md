@@ -5,7 +5,7 @@ The Icelandic Error Corpus L2 contains a number of texts that are written by lea
 Each text is stored as an xml-file with names beginning either with rit- or verk-, which corresponds to long essays (more than 1000 words) and short essays (less than 1000 words) respectively. 
 
 Amount of material:
-* 39 essays with 7130 revision spans and 9942 error codes.
+* 47 essays with 9431 revision spans and 13583 error codes.
 
 A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
