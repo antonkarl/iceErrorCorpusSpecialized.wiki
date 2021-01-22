@@ -1,11 +1,22 @@
-The Icelandic Error Corpus L2 contains a number of texts that are written by learners of Icelandic as a second language. The texts have been annotated for errors, such as spelling and grammar errors. 
+The Icelandic Specialized Error Corpora consists of the Icelandic L2 Error Corpus and the Icelandic Dyslexia Error Corpus.
 
-# Organization of the corpus
+The Icelandic L2 Error Corpus is a collection of texts in modern Icelandic written by learners of Icelandic as a second language. The Icelandic Dyslexia Error Corpus is a collection of texts in modern Icelandic written by native Icelandic speakers who have dyslexia. All texts in both corpora have been annotated for mistakes related to spelling, grammar, and other issues.
+
+# Organization of the Icelandic L2 corpus
 
 Each text is stored as an xml-file with names beginning either with rit- or verk-, which corresponds to long essays (more than 1000 words) and short essays (less than 1000 words) respectively. 
 
 Amount of material:
-* 56 essays with 10737 revision spans and 15580 error codes.
+* 56 essays with 10,698 revision spans and 15,349 categorized error instances.
+
+A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
+
+# Organization of the Icelandic Dyslexia corpus
+
+Each text is stored as an xml-file with names beginning with rit-.
+
+Amount of material:
+* 7 texts with 353 revision spans and 519 categorized error instances.
 
 A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
