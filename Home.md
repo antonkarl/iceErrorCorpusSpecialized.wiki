@@ -13,7 +13,7 @@ A revision span represents one or more words which have been changed. One error 
 
 # Organization of the Icelandic Dyslexia corpus
 
-Each text is stored as an xml-file with names beginning with rit-.
+Each text is stored as an xml-file with names beginning with texti-.
 
 Amount of material:
 * 7 texts with 353 revision spans and 519 categorized error instances.
