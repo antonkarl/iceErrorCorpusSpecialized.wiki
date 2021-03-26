@@ -16,7 +16,7 @@ A revision span represents one or more words which have been changed. One error 
 Each text is stored as an xml-file with names beginning with texti-.
 
 Amount of material:
-* 12 texts with 1,129 revision spans and 1,873 categorized error instances.
+* 15 texts with 1,323 revision spans and 2,233 categorized error instances.
 
 A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
