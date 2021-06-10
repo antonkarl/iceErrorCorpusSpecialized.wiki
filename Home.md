@@ -25,7 +25,7 @@ A revision span represents one or more words which have been changed. One error 
 Each text is stored as an xml-file with names consisting of the text's number within the corpus and the author's date of birth. As an example, a text titled _texti005-2008_ is no. 5 in the corpus, written by an author born in 2008.
 
 Amount of material:
-* 34 texts with 1,546 revision spans and 2,293 categorized error instances.
+* 45 texts with 2,496 revision spans and 3,741 categorized error instances.
 
 A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
