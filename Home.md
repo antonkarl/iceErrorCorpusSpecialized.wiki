@@ -7,7 +7,7 @@ The Icelandic L2 Error Corpus is a collection of texts in modern Icelandic writt
 Each text is stored as an xml-file with names beginning either with rit- or verk-, which corresponds to long essays (more than 1000 words) and short essays (less than 1000 words) respectively. 
 
 Amount of material:
-* 76 essays with 14,544 revision spans and 21,278 categorized error instances.
+* 76 essays with 14,926 revision spans and 21,842 categorized error instances.
 
 A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
